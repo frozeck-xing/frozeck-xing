@@ -105,12 +105,30 @@ AI helps me build and offer solutions faster, but it never makes the decisions t
 
 Every line of code here is reviewed by my 4 cats (mostly by walking on the keyboard).
 
-| | Cat | Role on the team |
-|---|---|---|
-| 👑 | **Katzebrot** | Grumpy, but she's my princess. Final approval on every PR, usually "no". |
-| ✨ | **Reshmond** | Gorgeous, and everybody loves him. Head of public relations. |
-| 🐾 | **Zekuro** | Super friendly and a natural hunter. Catches bugs, literally. |
-| 🌸 | **Kelrin** | Shy, but also beautiful. Quiet QA from under the desk. |
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/cats/katzebrot.jpg" width="180" alt="Katzebrot, a black and white tuxedo cat" /><br/>
+      <b>👑 Katzebrot</b><br/>
+      <sub>Grumpy, but she's my princess.<br/>Final approval on every PR, usually "no".</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/cats/reshmond.jpg" width="180" alt="Reshmond, an orange and white cat" /><br/>
+      <b>✨ Reshmond</b><br/>
+      <sub>Gorgeous, and everybody loves him.<br/>Head of public relations.</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/cats/zekuro.jpg" width="180" alt="Zekuro, a tortoiseshell cat" /><br/>
+      <b>🐾 Zekuro</b><br/>
+      <sub>Super friendly and a natural hunter.<br/>Catches bugs, literally.</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/cats/kelrin.jpg" width="180" alt="Kelrin, a calico and white cat" /><br/>
+      <b>🌸 Kelrin</b><br/>
+      <sub>Shy, but also beautiful.<br/>Quiet QA from under the desk.</sub>
+    </td>
+  </tr>
+</table>
 
 ```
   /\_/\      /\_/\      /\_/\      /\_/\
