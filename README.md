@@ -105,34 +105,48 @@ AI helps me build and offer solutions faster, but it never makes the decisions t
 
 Every line of code here is reviewed by my 4 cats (mostly by walking on the keyboard).
 
-<table align="center">
+<!--
+  Two floating pairs: one row of 4 on wide screens, a 2x2 grid on phones.
+  Backslashes in the ASCII ears are written as &#92; so GitHub doesn't treat
+  "\" at the end of a line as a line break.
+-->
+<table align="left">
   <tr>
-    <td align="center" valign="top" width="25%">
-      <img src="assets/cats/katzebrot.jpg" width="180" alt="Katzebrot, a black and white tuxedo cat" /><br/>
+    <td align="center" valign="top" width="50%">
+      <img src="assets/cats/katzebrot.jpg" width="175" alt="Katzebrot, a black and white tuxedo cat" /><br/>
       <b>👑 Katzebrot</b><br/>
-      <sub>Grumpy, but she's my princess.<br/>Final approval on every PR, usually "no".</sub>
+      <sub>Grumpy, but she's<br/>my princess.<br/>Final say on every PR,<br/>usually "no".</sub>
+<pre> /&#92;_/&#92;
+( -.- )
+ &gt; ^ &lt;</pre>
     </td>
-    <td align="center" valign="top" width="25%">
-      <img src="assets/cats/reshmond.jpg" width="180" alt="Reshmond, an orange and white cat" /><br/>
+    <td align="center" valign="top" width="50%">
+      <img src="assets/cats/reshmond.jpg" width="175" alt="Reshmond, an orange and white cat" /><br/>
       <b>✨ Reshmond</b><br/>
-      <sub>Gorgeous, and everybody loves him.<br/>Head of public relations.</sub>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <img src="assets/cats/zekuro.jpg" width="180" alt="Zekuro, a tortoiseshell cat" /><br/>
-      <b>🐾 Zekuro</b><br/>
-      <sub>Super friendly and a natural hunter.<br/>Catches bugs, literally.</sub>
-    </td>
-    <td align="center" valign="top" width="25%">
-      <img src="assets/cats/kelrin.jpg" width="180" alt="Kelrin, a calico and white cat" /><br/>
-      <b>🌸 Kelrin</b><br/>
-      <sub>Shy, but also beautiful.<br/>Quiet QA from under the desk.</sub>
+      <sub>Gorgeous, and<br/>everybody loves him.<br/>Head of public<br/>relations.</sub>
+<pre> /&#92;_/&#92;
+( ^.^ )
+ &gt; ^ &lt;</pre>
     </td>
   </tr>
 </table>
-
-```
-  /\_/\      /\_/\      /\_/\      /\_/\
- ( -.- )    ( ^.^ )    ( o.o )    ( =.= )
-  > ^ <      > ^ <      > ^ <      > ^ <
-Katzebrot  Reshmond    Zekuro     Kelrin
-```
+<table align="left">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="assets/cats/zekuro.jpg" width="175" alt="Zekuro, a tortoiseshell cat" /><br/>
+      <b>🐾 Zekuro</b><br/>
+      <sub>Super friendly and<br/>a natural hunter.<br/>Catches bugs,<br/>literally.</sub>
+<pre> /&#92;_/&#92;
+( o.o )
+ &gt; ^ &lt;</pre>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="assets/cats/kelrin.jpg" width="175" alt="Kelrin, a calico and white cat" /><br/>
+      <b>🌸 Kelrin</b><br/>
+      <sub>Shy, but also<br/>beautiful.<br/>Quiet QA from<br/>under the desk.</sub>
+<pre> /&#92;_/&#92;
+( =.= )
+ &gt; ^ &lt;</pre>
+    </td>
+  </tr>
+</table>
