@@ -1,0 +1,25 @@
+name: Profile summary cards
+
+# Builds the GitHub stats cards shown in README.md as SVGs inside this repo,
+# so the profile doesn't depend on an outside stats service staying up.
+on:
+  schedule:
+    - cron: "0 6 * * *" # once a day, 06:00 UTC
+  workflow_dispatch: # run it by hand from the Actions tab
+
+jobs:
+  build:
+    name: Generate profile summary cards
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # lets the action commit the generated SVGs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@v0.13.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          TIME_ZONE: America/Chihuahua
+          THEME: tokyonight

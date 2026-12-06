@@ -93,8 +93,8 @@ AI helps me build and offer solutions faster, but it never makes the decisions t
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=frozeck-xing&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=frozeck-xing&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+  <img height="165" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most committed languages" />
 </p>
 
 <p align="center">
